@@ -432,48 +432,6 @@
     flex-shrink: 0;
   }
 
-
-/* ===== OFFER POPUP ===== */
-.offer-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.82);
-  z-index: 9999;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-.offer-overlay.active { display: flex; }
-
-.offer-modal {
-  background: linear-gradient(145deg, #12142a, #0d0f1e);
-  border: 1px solid rgba(10,106,244,0.35);
-  border-radius: 20px;
-  padding: 32px 24px 28px;
-  max-width: 360px;
-  width: 100%;
-  text-align: center;
-  box-shadow: 0 0 40px rgba(10,106,244,0.18);
-  animation: popIn .25s ease-out;
-}
-@keyframes popIn {
-  from { transform: scale(.88); opacity:0; }
-  to   { transform: scale(1);   opacity:1; }
-}
-.offer-modal .lock-icon { font-size: 48px; margin-bottom: 12px; display: block; }
-.offer-modal h2 { font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 10px; line-height: 1.3; }
-.offer-modal p { font-size: 14px; color: rgba(255,255,255,0.72); margin-bottom: 24px; line-height: 1.6; }
-.offer-modal .offer-count { color: #0a6af4; font-weight: 700; }
-.offer-modal .cta-btn {
-  display: block; width: 100%; padding: 15px 20px;
-  background: linear-gradient(135deg, #0a6af4, #084fb8);
-  color: #fff; font-size: 16px; font-weight: 700;
-  border: none; border-radius: 12px; cursor: pointer;
-  text-decoration: none; transition: transform .15s, box-shadow .15s;
-}
-.offer-modal .cta-btn:active { transform: scale(.97); }
-
 </style>
 
 <style>
@@ -574,14 +532,14 @@
 <div class="sticky-footer">
   <div style="font-size:16px;font-weight:700;color:rgba(255,255,255,0.85);text-align:center;">Start Scrolling & Earning</div>
   <div class="store-buttons">
-    <a href="#" class="store-btn apple">
+    <a href="https://taprkr.com/r/eyJ0IjoicmFpbmxvb3QtY3ByIiwidGlkIjoiNDM1YWY5Y2Y2OGRlZGU5Y2EyNWMiLCJ0cyI6MTc5NzQ1Mjk1NjI1N30?s1=asd&feb=1" class="store-btn apple">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
       <div class="text-col">
         <span class="small-text">Download on</span>
         <span class="big-text">App Store</span>
       </div>
     </a>
-    <a href="#" class="store-btn google">
+    <a href="https://taprkr.com/r/eyJ0IjoicmFpbmxvb3QtY3ByIiwidGlkIjoiNDM1YWY5Y2Y2OGRlZGU5Y2EyNWMiLCJ0cyI6MTc5NzQ1Mjk1NjI1N30?s1=asd&feb=1" class="store-btn google">
       <svg viewBox="0 0 24 24" fill="none"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92z" fill="#4285F4"/><path d="M17.09 8.362l-3.297 3.638L17.09 15.638 21.457 13.12a1 1 0 0 0 0-1.74L17.09 8.362z" fill="#FBBC04"/><path d="M3.61 1.814L13.793 12l3.297-3.638L5.886 1.054a1.003 1.003 0 0 0-2.276.76z" fill="#34A853"/><path d="M3.61 22.186L17.09 15.638 13.793 12 3.61 22.186z" fill="#EA4335"/></svg>
       <div class="text-col">
         <span class="small-text">Get it on</span>
@@ -609,26 +567,6 @@ document.getElementById('iosBtn').onclick=()=>startLanding('ios');
 document.getElementById('androidBtn').onclick=()=>startLanding('android');
 
 // Store buttons redirect directly to href
-</script>
-<!-- Offer unlock popup -->
-<div class="offer-overlay" id="offerOverlay">
-  <div class="offer-modal">
-    <span class="lock-icon"><img src="data:image/png;base64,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" style="width:72px;height:72px;object-fit:contain;margin-bottom:12px;border-radius:14px;" alt="Block Blast"></span>
-    <h2>Unlock Scroll!</h2>
-    <div class="age-tag" style="display:inline-block;margin-bottom:14px;padding:5px 12px;background:rgba(10,106,244,0.15);border:1px solid rgba(10,106,244,0.4);border-radius:20px;color:#0a6af4;font-size:12px;font-weight:700;letter-spacing:.3px;">✓ Select 21+ for better payouts</div>
-    <p>Complete <span class="offer-count">3 to 5 offers</span> to get free access to <strong>Scroll</strong> and start earning money today!</p>
-    <a href="https://giftclick.org/?offer_id=REPLACE_ME&aff_id=REPLACE_ME&s1=rainloot&openExternalBrowser=1" class="cta-btn" id="modalCTA">View offers &rarr;</a>
-  </div>
-</div>
-
-<script>
-  // Intercept store buttons -> show popup
-  document.querySelectorAll('.store-btn').forEach(function(btn) {
-    btn.addEventListener('click', function(e) {
-      e.preventDefault();
-      document.getElementById('offerOverlay').classList.add('active');
-    });
-  });
 </script>
 
 </body>
